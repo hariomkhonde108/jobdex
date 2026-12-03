@@ -1,0 +1,42 @@
+name: Add a company
+description: Suggest an employer career page that Jobdex is missing.
+title: "Add company: "
+labels: [add-company]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Prefer a pull request? Add one record to `data/community/companies.json` (see CONTRIBUTING.md).
+        Please do not include personal details, salaries or hiring outcomes.
+  - type: input
+    id: name
+    attributes:
+      label: Company name
+    validations:
+      required: true
+  - type: input
+    id: career_url
+    attributes:
+      label: Official careers page
+      description: The employer's own careers page or its applicant tracking system board. Not LinkedIn, Indeed or other job boards.
+      placeholder: https://example.com/careers
+    validations:
+      required: true
+  - type: input
+    id: website
+    attributes:
+      label: Company website
+      placeholder: https://example.com
+    validations:
+      required: true
+  - type: input
+    id: locations
+    attributes:
+      label: Office or hiring locations (optional)
+      description: Country and city, as published by the employer.
+      placeholder: India — Bengaluru, Pune
+  - type: input
+    id: source
+    attributes:
+      label: Where the location is published
+      description: A page on the employer's site that states the location.

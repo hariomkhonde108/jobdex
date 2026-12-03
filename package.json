@@ -3,13 +3,17 @@
   "version": "0.1.0",
   "private": true,
   "engines": {
-    "node": ">=22"
+    "node": ">=22.6"
   },
   "scripts": {
     "dev": "next dev",
     "build": "next build --webpack",
     "start": "next start",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "test": "node --experimental-strip-types --no-warnings --test tests/search.test.mjs tests/live-jobs.test.mjs && python -m unittest discover -s tests",
+    "test:win": "node --experimental-strip-types --no-warnings --test tests/search.test.mjs tests/live-jobs.test.mjs && py -m unittest discover -s tests",
+    "check:count": "node scripts/check_directory_count.mjs",
+    "validate:community": "python scripts/validate_community.py"
   },
   "dependencies": {
     "next": "^16.2.0",

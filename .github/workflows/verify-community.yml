@@ -1,0 +1,22 @@
+name: Check submitted career pages
+
+# Fetches the career pages in data/community/companies.json when a pull request changes it.
+# Read-only token; the crawler honours robots.txt and refuses private network addresses.
+on:
+  pull_request:
+    paths: [data/community/companies.json]
+
+permissions:
+  contents: read
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Fetch submitted career pages
+        run: python scripts/validate_community.py --check-urls --contact "https://github.com/${{ github.repository }}"

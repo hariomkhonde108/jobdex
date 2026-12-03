@@ -12,7 +12,8 @@ export default function Home() {
           <span className="rounded-md bg-lime-300 p-2 text-neutral-950"><ScanLine aria-hidden="true" size={20} /></span>
           Jobdex
         </div>
-        <nav aria-label="Main navigation">
+        <nav aria-label="Main navigation" className="flex gap-1">
+          <Link href="/jobs" className="rounded-md px-3 py-2 text-sm font-semibold hover:bg-neutral-500/10">Live openings in India (pilot)</Link>
           <Link href="/tools" className="rounded-md px-3 py-2 text-sm font-semibold hover:bg-neutral-500/10">Career tools</Link>
         </nav>
       </header>

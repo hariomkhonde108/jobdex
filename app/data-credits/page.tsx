@@ -39,6 +39,15 @@ export default function DataCredits() {
           {" "}under <a className="underline" href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a>.
         </p>
       </section>
+      <section className="mt-8 border-t border-neutral-400/30 pt-6">
+        <h2 className="text-xl font-semibold">Live openings pilot</h2>
+        <p className="mt-2">
+          Current openings on the <Link href="/jobs" className="underline">live openings page</Link> come from employers&apos;
+          public boards through the{" "}
+          <a className="underline" href="https://developers.greenhouse.io/job-board.html">Greenhouse Job Board API</a>.
+          Each posting links to the employer&apos;s official application page.
+        </p>
+      </section>
     </main>
   );
 }

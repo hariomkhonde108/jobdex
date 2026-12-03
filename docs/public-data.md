@@ -8,6 +8,7 @@ The shipped directory snapshot combines the independently verified Jobdex pilot,
 | LastRound | [LastRound AI ATS Company Directory](https://doi.org/10.6084/m9.figshare.33154145), [publisher study](https://lastroundai.com/blog/salary-transparency-study-2026), CC BY 4.0 |
 | StoreSignal | [StoreSignal ATS job boards directory](https://github.com/storesignalhq/ats-job-boards), CC BY 4.0 |
 | Moonie | [Moonie ATS directory](https://github.com/moonie0201/ats-directory), CC0 1.0 |
+| Live openings (pilot) | [Greenhouse Job Board API](https://developers.greenhouse.io/job-board.html): employer-published postings from public boards. Jobdex stores the title, published location, eligibility evidence when stated, the official application URL and check times, and links to the employer’s posting for everything else. |
 
 Jobdex selects and deduplicates records and may derive URLs from published ATS slugs. The associated snapshot files retain the source revision and available source-check dates. Pending verification marks upstream-sourced career pages that still need a Jobdex check.
 

@@ -1,0 +1,32 @@
+name: Fix or remove an entry
+description: Report a broken, wrong or outdated career page.
+title: "Fix entry: "
+labels: [fix-entry]
+body:
+  - type: input
+    id: name
+    attributes:
+      label: Company name as shown on Jobdex
+    validations:
+      required: true
+  - type: dropdown
+    id: problem
+    attributes:
+      label: What is wrong?
+      options:
+        - Career page link is broken
+        - Link goes to the wrong company
+        - Location is wrong or missing
+        - Company has closed or merged
+        - Something else
+    validations:
+      required: true
+  - type: input
+    id: correct_url
+    attributes:
+      label: Correct official careers page (if known)
+  - type: textarea
+    id: details
+    attributes:
+      label: Details and evidence
+      description: A link to the employer's own page helps us verify the fix.

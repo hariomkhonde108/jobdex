@@ -4,7 +4,7 @@
 
 Browse employer career pages, filter by location, industry, career stage, verification, and investor, then open the official employer site or its hiring portal. Keep a shortlist in your browser or use your own coding agent to prepare and submit selected applications.
 
-[Agent workflow](docs/application-agent.md) · [Awesome tools](#awesome-career-tools) · [Run locally](#run-locally) · [Deploy on Vercel](#deploy-on-vercel) · [Data and licensing](#data-and-licensing)
+[Agent workflow](docs/application-agent.md) · [Awesome tools](#awesome-career-tools) · [Run locally](#run-locally) · [Deploy on Vercel](#deploy-on-vercel) · [Contribute](CONTRIBUTING.md) · [Data and licensing](#data-and-licensing)
 
 ## Ask your agent to help you apply
 
@@ -51,6 +51,10 @@ These are independent projects. Review the project's documentation, permissions,
 - [Job Radar](https://github.com/Vadim2090/job-radar) — Run a self-hosted feed monitor with configurable filters, relevance scoring, and digest reports.
 - [ATS Watcher](https://github.com/yuanhuanghuang/ats-watcher) — Monitor Greenhouse, Ashby, and Lever boards and email alerts for new matching roles.
 
+## Contribute
+
+Missing a company, or found a broken link? Open an [issue](../../issues/new/choose) or add a record to [`data/community/companies.json`](data/community/companies.json). [CONTRIBUTING.md](CONTRIBUTING.md) explains the rules and the checks CI runs.
+
 ## Run locally
 
 Use Node.js 22 or newer and npm. Python 3.11 or newer is needed only for the ingestion tools.
@@ -60,7 +64,23 @@ npm ci
 npm run dev
 ```
 
-Open http://localhost:3000. Use npm run build for a production build and python -m unittest discover -s tests for ingestion tests.
+Open http://localhost:3000. Use npm run build for a production build and npm test for the search, live-openings and ingestion tests (Node 22.6+ and Python 3.11+; on Windows use npm run test:win).
+
+## Live openings pilot (India)
+
+[/jobs](app/jobs/page.tsx) lists current openings imported from employer-managed Greenhouse job boards, separately from the company directory. A role is shown for a place only when the posting itself says so: its published location, or explicit eligibility such as “Remote, India”. An employer’s headquarters or a bare “Remote” label is not enough; those roles are listed under “eligibility unclear”. Each board records whether its last check succeeded, found zero openings or failed, and a failed check keeps the previous postings with their last successful check time.
+
+Refresh the snapshot (about two minutes at one request per second; replace the contact with a real project address):
+
+```sh
+python -m jobdex.live_jobs --contact "team@example.org"
+```
+
+Add `--all-directory` to check every Greenhouse board in the directory (about 7,000; several hours). Output goes to `data/live-jobs/`; every JSON file there is merged at build time.
+
+## Private local data
+
+Rows from privately supplied sources stay out of the repository. Put them in the git-ignored `local-data/directory/` folder, using the same file names as `data/local-directory/` (`companies.json`, `discovered.json`, `placement-employers.json`, `company-locations.json`). They are merged into local builds only; the public build uses the checked-in snapshots alone.
 
 ## Deploy on Vercel
 

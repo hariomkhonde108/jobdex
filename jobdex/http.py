@@ -50,6 +50,7 @@ class Page:
     body: str
     media_type: str = "text/html"
     location: str | None = None
+    truncated: bool = False
 
 
 def robots_allows(parser, url):
@@ -76,9 +77,10 @@ def robots_allows(parser, url):
 
 
 class Crawler:
-    def __init__(self, contact, delay=1):
+    def __init__(self, contact, delay=1, max_bytes=1024 * 1024):
         self.agent = f"JobdexBot/1.0 ({contact})"
         self.delay = max(1, delay)
+        self.max_bytes = max_bytes
         self.rules = {}
         self.next_request = {}
         self.blocked = set()
@@ -99,10 +101,11 @@ class Crawler:
             response = with_connection.getresponse()
             if response.status in {429, 503} or response.getheader("Retry-After"):
                 self.blocked.add(host)
-            limit = 1024 * 1024
+            limit = self.max_bytes
             chunks = []
             size = 0
-            deadline = time.monotonic() + 10
+            truncated = False
+            deadline = time.monotonic() + 20
             if response.status == 200:
                 while size < limit:
                     if time.monotonic() > deadline:
@@ -112,8 +115,9 @@ class Crawler:
                         break
                     chunks.append(chunk)
                     size += len(chunk)
+                truncated = size >= limit and bool(response.read1(1))
             return Page(url, response.status, b"".join(chunks).decode("utf-8", "replace"),
-                        response.headers.get_content_type(), response.getheader("Location"))
+                        response.headers.get_content_type(), response.getheader("Location"), truncated)
         finally:
             with_connection.close()
             self.next_request[host] = time.monotonic() + self.delay
