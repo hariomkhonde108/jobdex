@@ -1,0 +1,205 @@
+[
+  {
+    "id": "cbf5f02a-1904-55fc-93e4-e971e076ac40",
+    "slug": "1password-cbf5f02a19",
+    "name": "1Password",
+    "website_url": "https://1password.com/",
+    "data_source": [
+      {
+        "source": "manual",
+        "url": "https://1password.com/careers"
+      },
+      {
+        "source": "employer_evidence",
+        "url": "https://1password.com/careers"
+      }
+    ],
+    "logo_url": null,
+    "description": null,
+    "industry": null,
+    "company_type": null,
+    "headquarters": null,
+    "country": null,
+    "company_size": null,
+    "remote_friendly": null,
+    "career_url": "https://1password.com/careers",
+    "ats_provider": null,
+    "verification_status": "verified",
+    "last_verified_at": "2026-12-03T17:54:03.416645+00:00",
+    "created_at": "2026-12-03T17:54:03.416645+00:00"
+  },
+  {
+    "id": "647438b6-b0aa-5af6-bcf2-4efa17149b36",
+    "slug": "airbyte-647438b6b0",
+    "name": "Airbyte",
+    "website_url": "https://airbyte.com/",
+    "data_source": [
+      {
+        "source": "manual",
+        "url": "https://airbyte.com/company/careers"
+      },
+      {
+        "source": "employer_evidence",
+        "url": "https://airbyte.com/company/careers"
+      }
+    ],
+    "logo_url": null,
+    "description": null,
+    "industry": null,
+    "company_type": null,
+    "headquarters": null,
+    "country": null,
+    "company_size": null,
+    "remote_friendly": null,
+    "career_url": "https://airbyte.com/company/careers",
+    "ats_provider": null,
+    "verification_status": "verified",
+    "last_verified_at": "2026-12-03T17:54:03.416645+00:00",
+    "created_at": "2026-12-03T17:54:03.416645+00:00"
+  },
+  {
+    "id": "255f5290-ed31-5b49-9739-5b92965a2ba6",
+    "slug": "appsmith-255f5290ed",
+    "name": "Appsmith",
+    "website_url": "https://www.appsmith.com/",
+    "data_source": [
+      {
+        "source": "manual",
+        "url": "https://www.appsmith.com/careers"
+      },
+      {
+        "source": "employer_evidence",
+        "url": "https://www.appsmith.com/careers"
+      }
+    ],
+    "logo_url": null,
+    "description": null,
+    "industry": null,
+    "company_type": null,
+    "headquarters": null,
+    "country": null,
+    "company_size": null,
+    "remote_friendly": true,
+    "career_url": "https://www.appsmith.com/careers",
+    "ats_provider": null,
+    "verification_status": "verified",
+    "last_verified_at": "2026-12-03T17:54:03.416645+00:00",
+    "created_at": "2026-12-03T17:54:03.416645+00:00"
+  },
+  {
+    "id": "d3eade4a-483a-54c4-b275-d8ad2fe7dcbf",
+    "slug": "automattic-d3eade4a48",
+    "name": "Automattic",
+    "website_url": "https://automattic.com/",
+    "data_source": [
+      {
+        "source": "manual",
+        "url": "https://automattic.com/work-with-us/"
+      },
+      {
+        "source": "employer_evidence",
+        "url": "https://automattic.com/work-with-us/"
+      }
+    ],
+    "logo_url": null,
+    "description": null,
+    "industry": null,
+    "company_type": null,
+    "headquarters": null,
+    "country": null,
+    "company_size": null,
+    "remote_friendly": true,
+    "career_url": "https://automattic.com/work-with-us/",
+    "ats_provider": null,
+    "verification_status": "verified",
+    "last_verified_at": "2026-12-03T17:54:03.416645+00:00",
+    "created_at": "2026-12-03T17:54:03.416645+00:00"
+  },
+  {
+    "id": "134df85c-5e88-5d49-a4a2-18606c77ac04",
+    "slug": "brave-134df85c5e",
+    "name": "Brave",
+    "website_url": "https://brave.com/",
+    "data_source": [
+      {
+        "source": "manual",
+        "url": "https://brave.com/careers/"
+      },
+      {
+        "source": "employer_evidence",
+        "url": "https://brave.com/careers/"
+      }
+    ],
+    "logo_url": null,
+    "description": null,
+    "industry": null,
+    "company_type": null,
+    "headquarters": null,
+    "country": null,
+    "company_size": null,
+    "remote_friendly": null,
+    "career_url": "https://brave.com/careers/",
+    "ats_provider": null,
+    "verification_status": "verified",
+    "last_verified_at": "2026-12-03T17:54:03.416645+00:00",
+    "created_at": "2026-12-03T17:54:03.416645+00:00"
+  },
+  {
+    "id": "538b5df8-0636-5826-93a7-7896c47c63d6",
+    "slug": "buildkite-538b5df806",
+    "name": "Buildkite",
+    "website_url": "https://buildkite.com/",
+    "data_source": [
+      {
+        "source": "manual",
+        "url": "https://buildkite.com/about/careers/"
+      },
+      {
+        "source": "employer_evidence",
+        "url": "https://buildkite.com/about/careers/"
+      }
+    ],
+    "logo_url": null,
+    "description": null,
+    "industry": null,
+    "company_type": null,
+    "headquarters": null,
+    "country": null,
+    "company_size": null,
+    "remote_friendly": true,
+    "career_url": "https://buildkite.com/about/careers/",
+    "ats_provider": null,
+    "verification_status": "verified",
+    "last_verified_at": "2026-12-03T17:54:03.416645+00:00",
+    "created_at": "2026-12-03T17:54:03.416645+00:00"
+  },
+  {
+    "id": "f79007f1-188a-5e86-a869-4370528fae95",
+    "slug": "frappe-f79007f118",
+    "name": "Frappe",
+    "website_url": "https://frappe.io/",
+    "data_source": [
+      {
+        "source": "manual",
+        "url": "https://frappe.io/careers/open-positions"
+      },
+      {
+        "source": "employer_evidence",
+        "url": "https://frappe.io/careers/open-positions"
+      }
+    ],
+    "logo_url": null,
+    "description": null,
+    "industry": null,
+    "company_type": null,
+    "headquarters": null,
+    "country": null,
+    "company_size": null,
+    "remote_friendly": null,
+    "career_url": "https://frappe.io/careers/open-positions",
+    "ats_provider": null,
+    "verification_status": "verified",
+    "last_verified_at": "2026-12-03T17:54:03.416645+00:00",
+    "created_at": "2026-12-03T17:54:03.416645+00:00"
+  }
+]

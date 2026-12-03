@@ -1,0 +1,523 @@
+[
+  {
+    "name": "OpenAI",
+    "career_url": "https://openai.com/careers/",
+    "sector": "Technology",
+    "verification": "reviewed",
+    "backers": [
+      {
+        "name": "Y Combinator",
+        "source": "https://www.ycombinator.com/companies/openai"
+      },
+      {
+        "name": "Andreessen Horowitz (a16z)",
+        "source": "https://a16z.com/investment-list/"
+      }
+    ]
+  },
+  {
+    "name": "Stripe",
+    "career_url": "https://stripe.com/careers",
+    "sector": "Finance",
+    "verification": "reviewed",
+    "backers": [
+      {
+        "name": "Y Combinator",
+        "source": "https://www.ycombinator.com/companies/stripe"
+      },
+      {
+        "name": "Andreessen Horowitz (a16z)",
+        "source": "https://a16z.com/investment-list/"
+      },
+      {
+        "name": "Founders Fund",
+        "source": "https://foundersfund.com/portfolio/"
+      },
+      {
+        "name": "Sequoia Capital",
+        "source": "https://sequoiacap.com/companies/stripe"
+      }
+    ]
+  },
+  {
+    "name": "Airbnb",
+    "career_url": "https://careers.airbnb.com/",
+    "sector": "Travel",
+    "verification": "reviewed",
+    "backers": [
+      {
+        "name": "Y Combinator",
+        "source": "https://www.ycombinator.com/companies/airbnb"
+      },
+      {
+        "name": "Andreessen Horowitz (a16z)",
+        "source": "https://a16z.com/investment-list/"
+      },
+      {
+        "name": "Founders Fund",
+        "source": "https://foundersfund.com/portfolio/"
+      },
+      {
+        "name": "Sequoia Capital",
+        "source": "https://sequoiacap.com/companies/airbnb"
+      }
+    ]
+  },
+  {
+    "name": "Rippling",
+    "career_url": "https://www.rippling.com/careers",
+    "sector": "Technology",
+    "verification": "reviewed",
+    "backers": [
+      {
+        "name": "Y Combinator",
+        "source": "https://www.ycombinator.com/companies/rippling"
+      }
+    ]
+  },
+  {
+    "name": "Deel",
+    "career_url": "https://www.deel.com/careers/",
+    "sector": "Technology",
+    "verification": "reviewed",
+    "backers": [
+      {
+        "name": "Y Combinator",
+        "source": "https://www.ycombinator.com/companies/deel"
+      },
+      {
+        "name": "Andreessen Horowitz (a16z)",
+        "source": "https://a16z.com/investment-list/"
+      }
+    ]
+  },
+  {
+    "name": "Supabase",
+    "career_url": "https://supabase.com/careers",
+    "sector": "Technology",
+    "verification": "reviewed",
+    "backers": [
+      {
+        "name": "Y Combinator",
+        "source": "https://www.ycombinator.com/companies/supabase"
+      }
+    ]
+  },
+  {
+    "name": "Brex",
+    "career_url": "https://www.brex.com/careers",
+    "sector": "Finance",
+    "verification": "reviewed",
+    "backers": [
+      {
+        "name": "Y Combinator",
+        "source": "https://www.ycombinator.com/companies/brex"
+      }
+    ]
+  },
+  {
+    "name": "Flock Safety",
+    "career_url": "https://www.flocksafety.com/careers",
+    "sector": "Technology",
+    "verification": "reviewed",
+    "backers": [
+      {
+        "name": "Y Combinator",
+        "source": "https://www.ycombinator.com/companies/flock-safety"
+      }
+    ]
+  },
+  {
+    "name": "Vanta",
+    "career_url": "https://www.vanta.com/company/careers",
+    "sector": "Technology",
+    "verification": "reviewed",
+    "backers": [
+      {
+        "name": "Y Combinator",
+        "source": "https://www.ycombinator.com/companies/vanta"
+      },
+      {
+        "name": "Sequoia Capital",
+        "source": "https://sequoiacap.com/companies/vanta"
+      }
+    ]
+  },
+  {
+    "name": "Razorpay",
+    "career_url": "https://razorpay.com/careers/",
+    "sector": "Finance",
+    "verification": "reviewed",
+    "backers": [
+      {
+        "name": "Y Combinator",
+        "source": "https://www.ycombinator.com/companies/razorpay"
+      },
+      {
+        "name": "Peak XV Partners",
+        "source": "https://www.peakxv.com/companies/razorpay"
+      }
+    ]
+  },
+  {
+    "name": "Meesho",
+    "career_url": "https://www.meesho.io/jobs",
+    "sector": "Retail",
+    "verification": "reviewed",
+    "backers": [
+      {
+        "name": "Y Combinator",
+        "source": "https://www.ycombinator.com/companies/meesho"
+      },
+      {
+        "name": "Peak XV Partners",
+        "source": "https://www.peakxv.com/companies/meesho"
+      }
+    ]
+  },
+  {
+    "name": "Groww",
+    "career_url": "https://groww.in/careers",
+    "sector": "Finance",
+    "verification": "reviewed",
+    "backers": [
+      {
+        "name": "Y Combinator",
+        "source": "https://www.ycombinator.com/companies/groww"
+      },
+      {
+        "name": "Peak XV Partners",
+        "source": "https://www.peakxv.com/companies/groww"
+      }
+    ]
+  },
+  {
+    "name": "Zepto",
+    "career_url": "https://www.zepto.com/s/careers",
+    "sector": "Retail",
+    "verification": "reviewed",
+    "backers": [
+      {
+        "name": "Y Combinator",
+        "source": "https://www.ycombinator.com/companies/zepto"
+      }
+    ]
+  },
+  {
+    "name": "Cashfree Payments",
+    "career_url": "https://www.cashfree.com/careers/",
+    "sector": "Finance",
+    "verification": "reviewed",
+    "backers": [
+      {
+        "name": "Y Combinator",
+        "source": "https://www.ycombinator.com/companies/cashfree-payments"
+      }
+    ],
+    "aliases": [
+      "Cashfree"
+    ]
+  },
+  {
+    "name": "Nanonets",
+    "career_url": "https://nanonets.com/careers",
+    "sector": "Technology",
+    "verification": "reviewed",
+    "backers": [
+      {
+        "name": "Y Combinator",
+        "source": "https://www.ycombinator.com/companies/nanonets"
+      }
+    ],
+    "aliases": [
+      "NanoNets"
+    ]
+  },
+  {
+    "name": "Anduril Industries",
+    "career_url": "https://www.anduril.com/careers",
+    "sector": "Aerospace and defense",
+    "verification": "reviewed",
+    "backers": [
+      {
+        "name": "Andreessen Horowitz (a16z)",
+        "source": "https://a16z.com/investment-list/"
+      },
+      {
+        "name": "Founders Fund",
+        "source": "https://foundersfund.com/company/anduril/"
+      }
+    ],
+    "aliases": [
+      "Anduril"
+    ]
+  },
+  {
+    "name": "SpaceX",
+    "career_url": "https://www.spacex.com/careers",
+    "sector": "Aerospace and defense",
+    "verification": "reviewed",
+    "backers": [
+      {
+        "name": "Andreessen Horowitz (a16z)",
+        "source": "https://a16z.com/investment-list/"
+      },
+      {
+        "name": "Founders Fund",
+        "source": "https://foundersfund.com/portfolio/"
+      }
+    ]
+  },
+  {
+    "name": "ElevenLabs",
+    "career_url": "https://elevenlabs.io/careers",
+    "sector": "Technology",
+    "verification": "reviewed",
+    "backers": [
+      {
+        "name": "Andreessen Horowitz (a16z)",
+        "source": "https://a16z.com/investment-list/"
+      }
+    ]
+  },
+  {
+    "name": "Cursor",
+    "career_url": "https://cursor.com/careers",
+    "sector": "Technology",
+    "verification": "reviewed",
+    "backers": [
+      {
+        "name": "Andreessen Horowitz (a16z)",
+        "source": "https://a16z.com/investment-list/"
+      }
+    ],
+    "aliases": [
+      "Anysphere"
+    ]
+  },
+  {
+    "name": "Coinbase",
+    "career_url": "https://www.coinbase.com/careers",
+    "sector": "Finance",
+    "verification": "reviewed",
+    "backers": [
+      {
+        "name": "Andreessen Horowitz (a16z)",
+        "source": "https://a16z.com/investment-list/"
+      }
+    ]
+  },
+  {
+    "name": "Figma",
+    "career_url": "https://www.figma.com/careers/",
+    "sector": "Technology",
+    "verification": "reviewed",
+    "backers": [
+      {
+        "name": "Andreessen Horowitz (a16z)",
+        "source": "https://a16z.com/investment-list/"
+      },
+      {
+        "name": "Founders Fund",
+        "source": "https://foundersfund.com/portfolio/"
+      }
+    ]
+  },
+  {
+    "name": "Databricks",
+    "career_url": "https://www.databricks.com/company/careers",
+    "sector": "Technology",
+    "verification": "reviewed",
+    "backers": [
+      {
+        "name": "Andreessen Horowitz (a16z)",
+        "source": "https://a16z.com/investment-list/"
+      }
+    ]
+  },
+  {
+    "name": "Ramp",
+    "career_url": "https://ramp.com/careers",
+    "sector": "Finance",
+    "verification": "reviewed",
+    "backers": [
+      {
+        "name": "Founders Fund",
+        "source": "https://foundersfund.com/portfolio/"
+      },
+      {
+        "name": "Sequoia Capital",
+        "source": "https://sequoiacap.com/companies/ramp"
+      }
+    ],
+    "aliases": [
+      "Ramp Financial"
+    ]
+  },
+  {
+    "name": "Mercury",
+    "career_url": "https://mercury.com/jobs",
+    "sector": "Finance",
+    "verification": "reviewed",
+    "backers": [
+      {
+        "name": "Sequoia Capital",
+        "source": "https://sequoiacap.com/companies/mercury"
+      }
+    ],
+    "aliases": [
+      "Mercury Technologies"
+    ]
+  },
+  {
+    "name": "Palantir",
+    "career_url": "https://www.palantir.com/careers/",
+    "sector": "Technology",
+    "verification": "reviewed",
+    "backers": [
+      {
+        "name": "Founders Fund",
+        "source": "https://foundersfund.com/portfolio/"
+      }
+    ],
+    "aliases": [
+      "Palantir Technologies"
+    ]
+  },
+  {
+    "name": "Linear",
+    "career_url": "https://linear.app/careers",
+    "sector": "Technology",
+    "verification": "reviewed",
+    "backers": [
+      {
+        "name": "Sequoia Capital",
+        "source": "https://sequoiacap.com/companies/linear"
+      }
+    ]
+  },
+  {
+    "name": "BrowserStack",
+    "career_url": "https://www.browserstack.com/careers",
+    "sector": "Technology",
+    "verification": "reviewed",
+    "backers": [
+      {
+        "name": "Accel",
+        "source": "https://www.accel.com/companies/browserstack"
+      }
+    ]
+  },
+  {
+    "name": "Freshworks",
+    "career_url": "https://www.freshworks.com/company/careers/",
+    "sector": "Technology",
+    "verification": "reviewed",
+    "backers": [
+      {
+        "name": "Accel",
+        "source": "https://www.accel.com/companies/freshworks"
+      }
+    ]
+  },
+  {
+    "name": "Sentry",
+    "career_url": "https://sentry.io/careers/",
+    "sector": "Technology",
+    "verification": "reviewed",
+    "backers": [
+      {
+        "name": "Accel",
+        "source": "https://www.accel.com/companies/sentry"
+      }
+    ]
+  },
+  {
+    "name": "Scale AI",
+    "career_url": "https://scale.com/careers",
+    "sector": "Technology",
+    "verification": "reviewed",
+    "backers": [
+      {
+        "name": "Y Combinator",
+        "source": "https://www.ycombinator.com/companies/scale-ai"
+      }
+    ]
+  },
+  {
+    "name": "Swiggy",
+    "career_url": "https://careers.swiggy.in/explore-jobs",
+    "sector": "Retail",
+    "verification": "reviewed",
+    "backers": [
+      {
+        "name": "Accel",
+        "source": "https://www.accel.com/companies/swiggy"
+      }
+    ]
+  },
+  {
+    "name": "Flipkart",
+    "career_url": "https://www.flipkartcareers.com/",
+    "sector": "Retail",
+    "verification": "reviewed",
+    "backers": [
+      {
+        "name": "Accel",
+        "source": "https://www.accel.com/companies/flipkart"
+      }
+    ]
+  },
+  {
+    "name": "Sarvam AI",
+    "career_url": "https://www.sarvam.ai/careers",
+    "sector": "Technology",
+    "verification": "reviewed",
+    "backers": [
+      {
+        "name": "Lightspeed",
+        "source": "https://lsvp.com/company/sarvam-ai/"
+      }
+    ]
+  },
+  {
+    "name": "Darwinbox",
+    "career_url": "https://darwinbox.com/en-us/careers",
+    "sector": "Technology",
+    "verification": "reviewed",
+    "backers": [
+      {
+        "name": "Lightspeed",
+        "source": "https://newsroom.darwinbox.com/press-release/darwinbox-secures-us40-million-from-teachers-venture-growth"
+      },
+      {
+        "name": "Peak XV Partners",
+        "source": "https://newsroom.darwinbox.com/press-release/darwinbox-secures-us40-million-from-teachers-venture-growth"
+      }
+    ]
+  },
+  {
+    "name": "Cato Networks",
+    "career_url": "https://www.catonetworks.com/careers/",
+    "sector": "Technology",
+    "verification": "reviewed",
+    "backers": [
+      {
+        "name": "Lightspeed",
+        "source": "https://lsvp.com/company/cato-networks/"
+      }
+    ]
+  },
+  {
+    "name": "Hippocratic AI",
+    "career_url": "https://hippocraticai.com/careers/",
+    "sector": "Healthcare",
+    "verification": "reviewed",
+    "backers": [
+      {
+        "name": "General Catalyst",
+        "source": "https://www.generalcatalyst.com/companies/hippocratic-ai"
+      }
+    ]
+  }
+]

@@ -1,0 +1,15 @@
+node_modules/
+.next/
+out/
+.env*
+!.env.example
+__pycache__/
+*.pyc
+/local-data/
+next-env.d.ts
+*.tsbuildinfo
+
+# Private application files and local datasets
+.jobdex-private/
+local-data/
+*.local.json

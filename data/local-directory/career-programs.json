@@ -1,0 +1,140 @@
+{
+  "Google": [
+    {
+      "stage": "internship",
+      "url": "https://www.google.com/about/careers/applications/students/"
+    },
+    {
+      "stage": "graduate",
+      "url": "https://www.google.com/about/careers/applications/students/"
+    },
+    {
+      "stage": "apprenticeship",
+      "url": "https://www.google.com/about/careers/applications/students/"
+    }
+  ],
+  "Amazon": [
+    {
+      "stage": "internship",
+      "url": "https://atoz.amazon/en-us/jobs/career-programs/university"
+    },
+    {
+      "stage": "graduate",
+      "url": "https://atoz.amazon/en-us/jobs/career-programs/university"
+    }
+  ],
+  "Microsoft": [
+    {
+      "stage": "internship",
+      "url": "https://careers.microsoft.com/v2/global/en/students"
+    },
+    {
+      "stage": "graduate",
+      "url": "https://careers.microsoft.com/v2/global/en/students"
+    }
+  ],
+  "Apple": [
+    {
+      "stage": "internship",
+      "url": "https://www.apple.com/careers/us/work-at-apple/students.html"
+    }
+  ],
+  "NVIDIA": [
+    {
+      "stage": "internship",
+      "url": "https://www.nvidia.com/en-us/about-nvidia/careers/university-recruiting/"
+    },
+    {
+      "stage": "graduate",
+      "url": "https://www.nvidia.com/en-us/about-nvidia/careers/university-recruiting/"
+    }
+  ],
+  "JPMorgan Chase": [
+    {
+      "stage": "internship",
+      "url": "https://www.jpmorganchase.com/careers/explore-opportunities/programs"
+    },
+    {
+      "stage": "graduate",
+      "url": "https://www.jpmorganchase.com/careers/explore-opportunities/programs"
+    }
+  ],
+  "IBM": [
+    {
+      "stage": "internship",
+      "url": "https://www.ibm.com/careers/internships"
+    }
+  ],
+  "Oracle": [
+    {
+      "stage": "internship",
+      "url": "https://www.oracle.com/careers/students-grads/"
+    },
+    {
+      "stage": "graduate",
+      "url": "https://www.oracle.com/careers/students-grads/"
+    }
+  ],
+  "Goldman Sachs": [
+    {
+      "stage": "internship",
+      "url": "https://www.goldmansachs.com/careers/students"
+    },
+    {
+      "stage": "graduate",
+      "url": "https://www.goldmansachs.com/careers/students"
+    },
+    {
+      "stage": "experienced",
+      "url": "https://www.goldmansachs.com/careers/programs-for-professionals"
+    }
+  ],
+  "Hewlett Packard Enterprise": [
+    {
+      "stage": "internship",
+      "url": "https://careers.hpe.com/students"
+    },
+    {
+      "stage": "graduate",
+      "url": "https://careers.hpe.com/students"
+    }
+  ],
+  "PayPal": [
+    {
+      "stage": "internship",
+      "url": "https://careers.pypl.com/university-hiring/Intern-Hub/default.aspx"
+    },
+    {
+      "stage": "graduate",
+      "url": "https://careers.pypl.com/university-hiring/University-Overview/default.aspx"
+    }
+  ],
+  "Accenture": [
+    {
+      "stage": "graduate",
+      "url": "https://www.accenture.com/in-en/careers/life-at-accenture/entry-level"
+    },
+    {
+      "stage": "experienced",
+      "url": "https://www.accenture.com/in-en/careers/life-at-accenture/experienced"
+    }
+  ],
+  "GE HealthCare": [
+    {
+      "stage": "graduate",
+      "url": "https://careers.gehealthcare.com/global/en/entry-level-opportunities"
+    }
+  ],
+  "EY": [
+    {
+      "stage": "experienced",
+      "url": "https://www.ey.com/en_in/careers/job-search"
+    }
+  ],
+  "Deloitte": [
+    {
+      "stage": "experienced",
+      "url": "https://www.deloitte.com/ui/en/careers/join-deloitte/experienced-hires.html"
+    }
+  ]
+}

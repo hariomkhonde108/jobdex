@@ -1,0 +1,44 @@
+[
+  {
+    "name": "1Password",
+    "career_url": "https://1password.com/careers",
+    "verification": "automated",
+    "source": "Jobdex pilot"
+  },
+  {
+    "name": "Airbyte",
+    "career_url": "https://airbyte.com/company/careers",
+    "verification": "automated",
+    "source": "Jobdex pilot"
+  },
+  {
+    "name": "Appsmith",
+    "career_url": "https://www.appsmith.com/careers",
+    "verification": "automated",
+    "source": "Jobdex pilot"
+  },
+  {
+    "name": "Automattic",
+    "career_url": "https://automattic.com/work-with-us/",
+    "verification": "automated",
+    "source": "Jobdex pilot"
+  },
+  {
+    "name": "Brave",
+    "career_url": "https://brave.com/careers/",
+    "verification": "automated",
+    "source": "Jobdex pilot"
+  },
+  {
+    "name": "Buildkite",
+    "career_url": "https://buildkite.com/about/careers/",
+    "verification": "automated",
+    "source": "Jobdex pilot"
+  },
+  {
+    "name": "Frappe",
+    "career_url": "https://frappe.io/careers/open-positions",
+    "verification": "automated",
+    "source": "Jobdex pilot"
+  }
+]

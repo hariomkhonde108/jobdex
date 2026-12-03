@@ -1,0 +1,6 @@
+SELECT DISTINCT ?item ?itemLabel ?website WHERE {
+  { SELECT DISTINCT ?item ?website WHERE {
+      ?item wdt:P31 wd:Q783794; wdt:P17 wd:Q668; wdt:P856 ?website.
+    } ORDER BY ?item ?website LIMIT 250 }
+  SERVICE wikibase:label { bd:serviceParam wikibase:language "en". }
+} ORDER BY ?item ?website

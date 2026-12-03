@@ -1,0 +1,447 @@
+[
+  {
+    "name": "Google",
+    "career_url": "https://www.google.com/about/careers/applications/",
+    "sector": "Technology",
+    "verification": "reviewed",
+    "locations": [
+      {
+        "country": "India",
+        "cities": [
+          "Bengaluru",
+          "Hyderabad",
+          "Mumbai",
+          "Gurugram"
+        ]
+      },
+      {
+        "country": "United Kingdom",
+        "cities": [
+          "London"
+        ]
+      },
+      {
+        "country": "United States",
+        "cities": [
+          "New York City",
+          "Mountain View"
+        ]
+      }
+    ],
+    "location_source": "https://about.google/company-info/locations/"
+  },
+  {
+    "name": "Amazon",
+    "career_url": "https://www.amazon.jobs/en/",
+    "sector": "Technology",
+    "verification": "reviewed",
+    "locations": [
+      {
+        "country": "India",
+        "cities": [
+          "Bengaluru",
+          "Hyderabad",
+          "Chennai",
+          "Mumbai",
+          "Pune",
+          "Gurugram",
+          "New Delhi",
+          "Noida",
+          "Kolkata",
+          "Ahmedabad",
+          "Jaipur",
+          "Kochi"
+        ]
+      },
+      {
+        "country": "United States",
+        "cities": []
+      }
+    ],
+    "location_source": "https://www.amazon.jobs/en/search?country%5B%5D=IND"
+  },
+  {
+    "name": "Microsoft",
+    "career_url": "https://careers.microsoft.com/v2/global/en/home.html",
+    "sector": "Technology",
+    "verification": "reviewed",
+    "locations": [
+      {
+        "country": "India",
+        "cities": [
+          "Bengaluru",
+          "Hyderabad",
+          "Gurugram",
+          "Mumbai",
+          "Noida"
+        ]
+      },
+      {
+        "country": "United States",
+        "cities": [
+          "Seattle",
+          "New York City"
+        ]
+      },
+      {
+        "country": "Canada",
+        "cities": [
+          "Vancouver"
+        ]
+      },
+      {
+        "country": "Mexico",
+        "cities": [
+          "Mexico City"
+        ]
+      },
+      {
+        "country": "Brazil",
+        "cities": [
+          "São Paulo"
+        ]
+      },
+      {
+        "country": "United Arab Emirates",
+        "cities": [
+          "Dubai"
+        ]
+      },
+      {
+        "country": "China",
+        "cities": [
+          "Beijing",
+          "Shanghai",
+          "Shenzhen"
+        ]
+      }
+    ],
+    "location_source": "https://careers.microsoft.com/v2/global/en/locations.html"
+  },
+  {
+    "name": "Apple",
+    "career_url": "https://www.apple.com/careers/",
+    "sector": "Technology",
+    "verification": "reviewed",
+    "locations": [
+      {
+        "country": "India",
+        "cities": [
+          "Bengaluru",
+          "Hyderabad"
+        ]
+      },
+      {
+        "country": "United States",
+        "cities": [
+          "Austin",
+          "New York City",
+          "Los Angeles",
+          "San Diego",
+          "Seattle",
+          "Cupertino"
+        ]
+      },
+      {
+        "country": "United Kingdom",
+        "cities": [
+          "London"
+        ]
+      },
+      {
+        "country": "Germany",
+        "cities": [
+          "Munich"
+        ]
+      },
+      {
+        "country": "Ireland",
+        "cities": [
+          "Cork"
+        ]
+      },
+      {
+        "country": "Japan",
+        "cities": [
+          "Tokyo",
+          "Yokohama"
+        ]
+      },
+      {
+        "country": "Australia",
+        "cities": [
+          "Sydney"
+        ]
+      },
+      {
+        "country": "China",
+        "cities": [
+          "Beijing",
+          "Shanghai",
+          "Shenzhen"
+        ]
+      }
+    ],
+    "location_source": "https://www.apple.com/careers/in/work-at-apple/locations.html"
+  },
+  {
+    "name": "Meta",
+    "career_url": "https://www.metacareers.com/",
+    "sector": "Technology",
+    "verification": "reviewed",
+    "locations": [
+      {
+        "country": "United States",
+        "cities": []
+      }
+    ],
+    "location_source": "https://fortune.com/ranking/fortune500/2026/explore/"
+  },
+  {
+    "name": "NVIDIA",
+    "career_url": "https://www.nvidia.com/en-us/about-nvidia/careers/",
+    "sector": "Technology",
+    "verification": "reviewed",
+    "locations": [
+      {
+        "country": "United States",
+        "cities": []
+      }
+    ],
+    "location_source": "https://fortune.com/ranking/fortune500/2026/explore/"
+  },
+  {
+    "name": "Netflix",
+    "career_url": "https://jobs.netflix.com/",
+    "sector": "Technology",
+    "verification": "reviewed",
+    "locations": [
+      {
+        "country": "United States",
+        "cities": []
+      }
+    ],
+    "location_source": "https://fortune.com/ranking/fortune500/2026/explore/"
+  },
+  {
+    "name": "Tesla",
+    "career_url": "https://www.tesla.com/careers",
+    "sector": "Technology",
+    "verification": "reviewed",
+    "locations": [
+      {
+        "country": "United States",
+        "cities": []
+      }
+    ],
+    "location_source": "https://fortune.com/ranking/fortune500/2026/explore/"
+  },
+  {
+    "name": "IBM",
+    "career_url": "https://www.ibm.com/careers",
+    "sector": "Technology",
+    "verification": "reviewed",
+    "locations": [
+      {
+        "country": "United States",
+        "cities": []
+      }
+    ],
+    "location_source": "https://fortune.com/ranking/fortune500/2026/explore/"
+  },
+  {
+    "name": "Oracle",
+    "career_url": "https://www.oracle.com/careers/",
+    "sector": "Technology",
+    "verification": "reviewed",
+    "locations": [
+      {
+        "country": "United States",
+        "cities": []
+      }
+    ],
+    "location_source": "https://fortune.com/ranking/fortune500/2026/explore/"
+  },
+  {
+    "name": "Salesforce",
+    "career_url": "https://www.salesforce.com/company/careers/",
+    "sector": "Technology",
+    "verification": "reviewed",
+    "locations": [
+      {
+        "country": "United States",
+        "cities": []
+      }
+    ],
+    "location_source": "https://fortune.com/ranking/fortune500/2026/explore/"
+  },
+  {
+    "name": "Adobe",
+    "career_url": "https://careers.adobe.com/us/en",
+    "sector": "Technology",
+    "verification": "reviewed",
+    "locations": [
+      {
+        "country": "United States",
+        "cities": []
+      }
+    ],
+    "location_source": "https://fortune.com/ranking/fortune500/2026/explore/"
+  },
+  {
+    "name": "Cisco",
+    "career_url": "https://careers.cisco.com/global/en",
+    "sector": "Technology",
+    "verification": "reviewed",
+    "locations": [
+      {
+        "country": "United States",
+        "cities": []
+      }
+    ],
+    "location_source": "https://fortune.com/ranking/fortune500/2026/explore/"
+  },
+  {
+    "name": "Intel",
+    "career_url": "https://www.intel.com/content/www/us/en/jobs/locations.html",
+    "sector": "Technology",
+    "verification": "reviewed",
+    "locations": [
+      {
+        "country": "United States",
+        "cities": []
+      }
+    ],
+    "location_source": "https://fortune.com/ranking/fortune500/2026/explore/"
+  },
+  {
+    "name": "Walmart",
+    "career_url": "https://careers.walmart.com/us/en/home",
+    "sector": "Retail",
+    "verification": "reviewed",
+    "locations": [
+      {
+        "country": "United States",
+        "cities": []
+      }
+    ],
+    "location_source": "https://fortune.com/ranking/fortune500/2026/explore/"
+  },
+  {
+    "name": "Costco",
+    "career_url": "https://www.costco.com/f/-/careers",
+    "sector": "Retail",
+    "verification": "reviewed",
+    "locations": [
+      {
+        "country": "United States",
+        "cities": []
+      }
+    ],
+    "location_source": "https://fortune.com/ranking/fortune500/2026/explore/"
+  },
+  {
+    "name": "Target",
+    "career_url": "https://corporate.target.com/careers",
+    "sector": "Retail",
+    "verification": "reviewed",
+    "locations": [
+      {
+        "country": "United States",
+        "cities": []
+      }
+    ],
+    "location_source": "https://fortune.com/ranking/fortune500/2026/explore/"
+  },
+  {
+    "name": "The Home Depot",
+    "career_url": "https://careers.homedepot.com/",
+    "sector": "Retail",
+    "verification": "reviewed",
+    "locations": [
+      {
+        "country": "United States",
+        "cities": []
+      }
+    ],
+    "location_source": "https://fortune.com/ranking/fortune500/2026/explore/"
+  },
+  {
+    "name": "CVS Health",
+    "career_url": "https://jobs.cvshealth.com/us/en/home",
+    "sector": "Healthcare",
+    "verification": "reviewed",
+    "locations": [
+      {
+        "country": "United States",
+        "cities": []
+      }
+    ],
+    "location_source": "https://fortune.com/ranking/fortune500/2026/explore/"
+  },
+  {
+    "name": "UnitedHealth Group",
+    "career_url": "https://careers.unitedhealthgroup.com/search-jobs",
+    "sector": "Healthcare",
+    "verification": "reviewed",
+    "locations": [
+      {
+        "country": "United States",
+        "cities": []
+      }
+    ],
+    "location_source": "https://fortune.com/ranking/fortune500/2026/explore/"
+  },
+  {
+    "name": "JPMorgan Chase",
+    "career_url": "https://www.jpmorganchase.com/careers",
+    "sector": "Finance",
+    "verification": "reviewed",
+    "locations": [
+      {
+        "country": "United States",
+        "cities": []
+      }
+    ],
+    "location_source": "https://fortune.com/ranking/fortune500/2026/explore/"
+  },
+  {
+    "name": "ExxonMobil",
+    "career_url": "https://corporate.exxonmobil.com/careers",
+    "sector": "Energy",
+    "verification": "reviewed",
+    "locations": [
+      {
+        "country": "United States",
+        "cities": []
+      }
+    ],
+    "location_source": "https://fortune.com/ranking/fortune500/2026/explore/"
+  },
+  {
+    "name": "Chevron",
+    "career_url": "https://careers.chevron.com/",
+    "sector": "Energy",
+    "verification": "reviewed",
+    "locations": [
+      {
+        "country": "United States",
+        "cities": []
+      }
+    ],
+    "location_source": "https://fortune.com/ranking/fortune500/2026/explore/"
+  },
+  {
+    "name": "The Walt Disney Company",
+    "career_url": "https://join.disneycareers.com/global/en/home",
+    "sector": "Media",
+    "verification": "reviewed",
+    "locations": [
+      {
+        "country": "United States",
+        "cities": []
+      }
+    ],
+    "location_source": "https://fortune.com/ranking/fortune500/2026/explore/"
+  }
+]
