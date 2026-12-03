@@ -85,7 +85,7 @@ export default function LiveJobs({ postings }: { postings: Posting[] }) {
                 <p className="text-xs text-neutral-600 dark:text-neutral-300">
                   Last checked {date.format(new Date(posting.last_checked_at))}
                   {posting.first_published && <> · Posted {date.format(new Date(posting.first_published))}</>}
-                  {" "}· Source: {posting.source === "greenhouse" ? "Greenhouse job board" : posting.source === "lever" ? "Lever job board" : posting.source}
+                  {" "}· Source: {posting.source === "greenhouse" ? "Greenhouse job board" : posting.source}
                 </p>
               </div>
               <a href={posting.application_url!} target="_blank" rel="noopener noreferrer"
